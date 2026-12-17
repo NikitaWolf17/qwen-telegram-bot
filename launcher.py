@@ -469,7 +469,7 @@ exit / quit
             try:
                 argv = [
                     item.decode(errors="replace")
-                    for item in (entry / "cmdline").read_bytes().split(b"\\0")
+                    for item in (entry / "cmdline").read_bytes().split(b"\0")
                     if item
                 ]
                 if str(BOT_SCRIPT) in argv:
